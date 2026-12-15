@@ -1,5 +1,9 @@
 # Twin Lanterns
 
+[![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/vedreal/spot-difference-01/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/vedreal/spot-difference-01/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+
 A spot-the-difference voyage in six pictures. Two near-identical scenes sit
 side by side under the lanterns; one of them has been quietly changed. Find
 every difference before your hearts run out.
